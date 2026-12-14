@@ -1,0 +1,16 @@
+{
+	"name": "akki-adf1413",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "777cbb22-c112-469f-9968-2344d30e2327",
+		"tenantId": "edcb69da-563d-4aa0-a13e-94be9a1d722d"
+	}
+}
